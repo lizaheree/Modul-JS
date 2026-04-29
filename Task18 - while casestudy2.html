@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Javascript</title>
+</head>
+<body>
+
+<script type="text/javascript">
+    var total = 0;
+    var angka = prompt('Masukkan angka (ketik -1 untuk berhenti):');
+
+    while (parseInt(angka) !== -1) {
+        total += parseInt(angka);
+        angka = prompt('Masukkan angka (ketik -1 untuk berhenti):');
+    }
+    console.log('Total: ' + total);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Javascript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body><br/>
+
+<div class="w3-container w3-card" style="max-width:500px; margin:auto; padding:30px;">
+    <h3 style="text-align:center;"><b>Create Account</b></h3>
+
+    <div class="w3-row">
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="fname" type="text" placeholder="First Name">
+        </div>
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="lname" type="text" placeholder="Last Name">
+        </div>
+    </div>
+
+    <div class="w3-padding-small">
+        <input class="w3-input w3-border" id="country" type="text" placeholder="Country">
+    </div>
+
+    <div class="w3-row">
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="email" type="text" placeholder="Email Address">
+        </div>
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="phone" type="text" placeholder="Phone Number">
+        </div>
+    </div>
+
+    <div class="w3-row">
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="password" type="password" placeholder="Password">
+        </div>
+        <div class="w3-half w3-padding-small">
+            <input class="w3-input w3-border" id="confirm" type="password" placeholder="Confirm Password">
+        </div>
+    </div>
+
+    <div class="w3-padding-small">
+        <input type="checkbox" id="terms"> <label>Terms and Condition</label>
+    </div>
+
+    <div style="text-align:center;" class="w3-padding-small">
+        <button class="w3-button w3-blue" onclick="createAccount()">Create</button>
+    </div>
+</div>
+
+<div class="w3-container" style="max-width:500px; margin:auto; padding:20px;">
+    <p id="result"></p>
+</div>
+
+<script>
+    function createAccount() {
+        var fname    = document.getElementById("fname").value;
+        var lname    = document.getElementById("lname").value;
+        var country  = document.getElementById("country").value;
+        var email    = document.getElementById("email").value;
+        var phone    = document.getElementById("phone").value;
+        var password = document.getElementById("password").value;
+        var confirm  = document.getElementById("confirm").value;
+        var terms    = document.getElementById("terms").checked;
+
+        var passStatus;
+        if (password === confirm) {
+            passStatus = 'Password sama dengan Confirm Password';
+        } else {
+            passStatus = 'Password TIDAK sama dengan Confirm Password';
+        }
+
+        var output = 'First Name: ' + fname + '<br>' +
+                     'Last Name: ' + lname + '<br>' +
+                     'Country: ' + country + '<br>' +
+                     'Email: ' + email + '<br>' +
+                     'Phone: ' + phone + '<br>' +
+                     'Terms: ' + (terms ? 'Disetujui' : 'Tidak Disetujui') + '<br>' +
+                     passStatus;
+
+        document.getElementById("result").innerHTML = output;
+    }
+    </script>
+
+</body>
+</html>
