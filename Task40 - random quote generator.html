@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Javascript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+
+<body><br/>
+    <p id="quote">Klik tombol</p>
+    <button onclick="showQuote()">Quote Baru</button>
+
+<script>
+    const quotes = [
+        "Programmer: A machine that turns coffee into code.",
+        "Computers are fast; programmers keep it slow.",
+        "When I wrote this code, only God and I understood what I did. Now only God knows.",
+        "Don't be afraid to give up the good to go for the great.",
+        "A son asked his father (a programmer) why the sun rises in the east, and sets in the west. His response? It works, don’t touch!",
+        "Success is not the key to happiness. Happiness is the key to success.",
+        "How many programmers does it take to change a light bulb? None, that’s a hardware problem.",
+        "Programming is like sex: One mistake and you have to support it for the rest of your life.",
+        "Don't watch the clock; do what it does. Keep going.",
+        "The only way to do great work is to love what you do."
+    ];
+    function showQuote() {
+        const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+        document.getElementById("quote").textContent = randomQuote;
+    }
+</script>
+
+</body>
+</html>
